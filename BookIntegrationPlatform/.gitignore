@@ -1,0 +1,14 @@
+# Файлы Visual Studio
+.vs/
+*.user
+*.suo
+
+# Результаты сборки
+bin/
+obj/
+
+# Локальные настройки запуска с секретами
+Properties/launchSettings.json
+
+# Локальные файлы конфигурации с секретами
+appsettings.Development.json
